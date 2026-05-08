@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Space Grotesk', sans-serif;
+  background: #000000;
+  color: #ffffff;
+}
+
+.slide-container {
+  @apply h-screen w-screen flex flex-col items-center justify-center px-8 relative overflow-hidden;
+}
+
+.stat-number {
+  @apply text-7xl md:text-9xl font-bold tracking-tight;
+}
+
+.stat-label {
+  @apply text-lg md:text-xl text-white/60 mt-4 font-medium;
+}
+
+.stat-subtext {
+  @apply text-sm md:text-base text-white/40 mt-2;
+}
+
+.slide-dots {
+  @apply flex gap-2;
+}
+
+.slide-dot {
+  @apply w-2 h-2 rounded-full transition-all duration-300;
+}
+
+.slide-dot.active {
+  @apply w-6 rounded-full;
+}
